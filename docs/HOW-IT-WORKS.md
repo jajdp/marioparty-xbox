@@ -51,7 +51,7 @@ compiled for the N64's processor, turned into C like the rest of the ROM, and **
 linker swaps them because they go first. Here everything is a library, and from a library the linker only takes what it is missing: a function could
 stay in its old version, with nothing to say so.
 
-So that library goes first and whole (`/wholearchive`), and at the end `construir.py` looks in the linker's map to see that all 47 are in their new
+So that library goes first and whole (`/wholearchive`), and at the end `construir.py` looks in the linker's map to see that all 49 are in their new
 version. If one is missing, it stops.
 
 ## The shaders
@@ -74,8 +74,8 @@ pixel, so that the flat drawings of the N64 fall where they should. The console 
 the triangles over the screen it only looks as far as its usual pattern goes, which is 4/16. If the second point was all that a triangle covered of a
 piece of the screen, that point was left unpainted: specks and dashes at the seams.
 
-The two points are now at 0/16 and 4/16, the same distance apart. Measured on an Xbox Series X, in the game's opening, with photos of the same
-instants before and after:
+The two points are now at 0/16 and 4/16, the same distance apart. Measured on an Xbox Series X, in the opening of the game's v0.2.3, with photos of the
+same instants before and after:
 
 | **MS Anti-Aliasing**, in **Settings** → **Graphics** | Loose dots in each photo, before → now |
 |---|---|
@@ -83,17 +83,17 @@ instants before and after:
 | **4X** | 83 → 48 (88 pairs) |
 | None | 48, against 45 with 2X as it is now (73 pairs) |
 
-With no antialiasing there are as many as now: what is left belongs to the drawing. With **4X** the last point was only 1/16 too far, and it is fixed
-in the same way.
+With no antialiasing there are as many as now: what is left belongs to the drawing. In v0.2.6 it is the same: 53, against 51 with 2X (70 pairs). With
+**4X** the last point was only 1/16 too far, and it is fixed in the same way.
 
 ## How it runs
 
 Measured on 2026-12-30 at 1920×1080, with the 2X antialiasing it comes with:
 
-| | Series X, opening | Series X, a party | Series S, opening | Series S, a party |
+| | Series X, opening | Series X, a party, with v0.2.3 | Series S, opening | Series S, a party |
 |---|---|---|---|---|
-| Frames per second, every ten seconds | 34.4 in the first ten, while it gets its shaders ready; after that, 59.5 to 60.0 | 58.3 to 60.0 | 31.6 in the first ten, while it gets its shaders ready; after that, 58.7 to 60.0 | 58.5 to 60.1 |
-| The frame that took the longest | 528 ms when starting; after 20 seconds, 26 ms | 164 ms | 516 ms when starting; after 20 seconds, 23 ms | 163 ms |
+| Frames per second, every ten seconds | 33.2 in the first ten, while it gets its shaders ready; after that, 59.5 to 60.1 | 58.3 to 60.0 | 31.7 in the first ten, while it gets its shaders ready; after that, 58.9 to 60.0 | 58.4 to 60.0 |
+| The frame that took the longest | 533 ms when starting; after 20 seconds, 24 ms | 164 ms | 514 ms when starting; after 20 seconds, 27 ms | 159 ms |
 | Memory, at most, of the 5 GB the console gives | 1.6 GB | 1.7 GB | 1.6 GB | 1.7 GB |
 
 In the parties the four players were the machine, on *DK's Jungle Adventure*, minigames included: more than five minutes in a row on each console.
@@ -106,7 +106,7 @@ In `LocalState`, which the portal's **File explorer** shows:
 |---|---|
 | `marioparty.n64.us.1.0.z64` | Your ROM |
 | `saves\` | Your saved games |
-| `general.json`, `graphics.json`, `sound.json` | The settings |
+| `general.json`, `graphics.json`, `sound.json` and `controls.json` | The settings |
 | `mods\`, `mod_config\` and `mods.json` | The mods, if you add any |
 | `arranque.txt` | The start, step by step, and the crashes, with the place in the code |
 | `ritmo.txt` | Every 10 seconds, how many frames per second it was running at, how long the longest one took and how much memory it used |
@@ -125,21 +125,22 @@ Three text files in `LocalState`. Without them, everything is the way it should 
 
 ## How it was checked
 
-**The recipe.** The guide was followed from an empty folder, with the PowerShell that comes with Windows: it took 14 minutes and 46 seconds, of which
-eleven and a half went on the downloads and the patches. The only step not taken was the certificate's: it was signed with one we already had. The
+**The recipe.** The guide was followed from an empty folder, with the PowerShell that comes with Windows: it took 15 minutes and 33 seconds, of which
+just under twelve went on the downloads and the patches. The only step not taken was the certificate's: it was signed with one we already had. The
 package that came out is the one that was tested.
 
-**The package**, on an Xbox Series X and on an Xbox Series S:
+**The package**, on an Xbox Series S. On an Xbox Series X, all but the party, the saving and the Xbox button, which were tried there that same day
+with the package of version 1.1.0, which has v0.2.3:
 
 | Test | Detail |
 |---|---|
 | Installing it | On a console without the game: until it is opened once there is no folder for the ROM, and uploading it fails; opened once, it says **Load ROM**; with the ROM in its place and opened again, **Start Game** |
 | With the seed first | It went in, and the package on top of it |
-| On top of another version | The ROM, the settings and the saved game stayed |
-| A party | The four players set to **COM**, from turn 5 to turn 7 on each console, with their minigames. `errores.txt` was left empty |
-| Saving | Saved after every turn, the file changed when turns 5 and 6 ended. Closed halfway through turn 7 and opened again, it offered turn 7 and went on from its start. The same on both |
+| On top of another version | The package of version 1.1.0, with v0.2.3, and this one on top: the ROM, the settings and the saved game stayed |
+| A party | The four players set to **COM**, from turn 5 to turn 7, with their minigames. `errores.txt` was left empty |
+| Saving | Saved after every turn, the file changed when each one ended. Closed halfway through turn 7 and opened again, it offered turn 7 and went on from its start |
 | Leaving with the Xbox button | Back after ten minutes, it went on where it was. When another game was opened, the console closed it |
-| The first page and the settings | **Exit** closes the game, and **Controls** and **Graphics** have what the guide says of them |
+| The first page and the settings | **Exit** closes the game, **Controls** now has the keyboard's keys too, and **Graphics** what the guide says of it |
 | Removing it | Only this game went from the console's list |
 
 The game was driven with keys sent from a PC, through the portal.

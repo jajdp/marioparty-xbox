@@ -1,6 +1,6 @@
 # Mario Party en Xbox — un port UWP
 
-Cómo coger [Mario Party: Recompiled](https://github.com/n64hub/mario-party-recomp) v0.2.3, que convierte el juego de la Nintendo 64 en un
+Cómo coger [Mario Party: Recompiled](https://github.com/n64hub/mario-party-recomp) v0.2.6, que convierte el juego de la Nintendo 64 en un
 programa para PC, y ejecutarlo **en una Xbox Series X o Series S en modo desarrollador**.
 
 *(English: [README.md](README.md))*
@@ -60,11 +60,11 @@ Esto es lo que costó tiempo. La receta ya se ocupa de todo:
 
 ## La versión del juego
 
-Es la **v0.2.3**, del 2026-10-31, la que se ha probado en las consolas. Sus autores publican versiones nuevas muy a menudo —el 2026-12-30 iban por la
-v0.2.133—, y esta receta no las sigue: los cambios de `patches/` están escritos sobre la v0.2.3. [Lo que han arreglado desde
-entonces](https://github.com/n64hub/mario-party-recomp/releases) no está aquí. Se notan dos cosas: con el movimiento suave que trae de fábrica, una
-parte de un personaje puede parpadear un instante, y al cambiar de turno la cortina se cierra sobre las casillas y los personajes, pero no sobre el
-mapa.
+Es la **v0.2.6**, del 2026-11-03, la que se ha probado en las consolas. Sus autores publican versiones nuevas muy a menudo —el 2026-12-30 iban por la
+v0.2.136—, y esta receta no las sigue: los cambios de `patches/` se probaron con la v0.2.6. [Lo que han hecho desde
+entonces](https://github.com/n64hub/mario-party-recomp/releases) no está aquí: sobre todo, jugar en línea con otros ordenadores, todavía experimental;
+arreglos de cómo se ven los tableros y los minijuegos en pantalla ancha; y arreglos de cierres, entre ellos uno que podía llegar al final de una
+partida larga ([v0.2.71](https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.71)).
 
 ## Créditos y licencia
 

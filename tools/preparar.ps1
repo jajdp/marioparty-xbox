@@ -27,7 +27,7 @@ function Get-Dentro([string]$carpeta, [string[]]$cuales, [switch]$Todo) {
 }
 
 # --- el código del juego ----------------------------------------------------------------------------------------------
-$commit = '7567979ab4e21809b22e4cf4087dbf9d67dfbf93'         # la versión 0.2.3
+$commit = '754ffdc8cdf2013655829974a15f637a76989316'         # la versión 0.2.6
 # Dónde va cada parche: la carpeta de juego\, el de su versión para el navegador, que el juego lleva también en el PC (los trae él, en
 # lib\N64Recomp-browser\patches), y el de esta receta.
 $parches = @(
