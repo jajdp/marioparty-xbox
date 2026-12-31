@@ -89,10 +89,10 @@ punto solo se salía por 1/16, y está corregido igual.
 
 Medido el 2026-12-30 a 1920×1080, con el suavizado 2X que trae de fábrica:
 
-| | Series X, apertura | Series X, una partida, con la v0.2.3 | Series S, apertura | Series S, una partida |
+| | Series X, apertura | Series X, una partida | Series S, apertura | Series S, una partida |
 |---|---|---|---|---|
-| Imágenes por segundo, cada diez segundos | 33,2 en los diez primeros, mientras prepara los sombreadores; después, de 59,5 a 60,1 | de 58,3 a 60,0 | 31,7 en los diez primeros, mientras prepara los sombreadores; después, de 58,9 a 60,0 | de 58,4 a 60,0 |
-| La imagen que más tardó | 533 ms al arrancar; pasados 20 segundos, 24 ms | 164 ms | 514 ms al arrancar; pasados 20 segundos, 27 ms | 159 ms |
+| Imágenes por segundo, cada diez segundos | 33,2 en los diez primeros, mientras prepara los sombreadores; después, de 59,5 a 60,1 | de 58,2 a 60,1 | 31,7 en los diez primeros, mientras prepara los sombreadores; después, de 58,9 a 60,0 | de 58,4 a 60,0 |
+| La imagen que más tardó | 533 ms al arrancar; pasados 20 segundos, 24 ms | 163 ms | 514 ms al arrancar; pasados 20 segundos, 27 ms | 159 ms |
 | Memoria, como mucho, de los 5 GB que da la consola | 1,6 GB | 1,7 GB | 1,6 GB | 1,7 GB |
 
 En las partidas jugaba la máquina con los cuatro personajes, en *DK's Jungle Adventure*, minijuegos incluidos: más de cinco minutos seguidos en cada
@@ -129,17 +129,16 @@ Tres archivos de texto en `LocalState`. Sin ellos, todo está como debe:
 doce se fueron en las descargas y los parches. El único paso que no se dio es el del certificado: se firmó con uno que ya había. El paquete que salió
 es el que se probó.
 
-**El paquete**, en una Xbox Series S. En una Xbox Series X, todo menos la partida, el guardar y el botón Xbox, que se probaron allí ese mismo día con
-el paquete de la versión 1.1.0, que lleva la v0.2.3:
+**El paquete**, en una Xbox Series S y en una Xbox Series X:
 
 | Prueba | Detalle |
 |---|---|
 | Instalarlo | En una consola sin el juego: hasta que no se abre una vez no hay carpeta para la ROM, y subirla falla; abierto una vez, dice **Load ROM**; con la ROM en su sitio y abierto de nuevo, **Start Game** |
 | Con la semilla antes | Entró, y el paquete encima de ella |
 | Encima de otra versión | El paquete de la versión 1.1.0, con la v0.2.3, y este encima: la ROM, los ajustes y la partida se quedaron |
-| Una partida | Los cuatro personajes en **COM**, del turno 5 al 7, con sus minijuegos. `errores.txt` quedó vacío |
+| Una partida | Los cuatro personajes en **COM**, con sus minijuegos, más de cinco minutos seguidos en cada consola. `errores.txt` quedó vacío |
 | Guardar | Guardando en cada turno, el archivo cambió al acabar cada uno. Cerrado a mitad del turno 7 y abierto de nuevo, ofreció el turno 7 y siguió desde su principio |
-| Salir con el botón Xbox | Al volver a los diez minutos, siguió donde estaba. Al abrir otro juego, la consola lo cerró |
+| Salir con el botón Xbox | Al volver a los diez minutos en la Series S, y al minuto en la Series X, siguió donde estaba. Al abrir otro juego, la consola lo cerró |
 | La primera página y los ajustes | **Exit** cierra el juego, **Controls** trae ahora también las teclas del teclado, y **Graphics** lo que la guía dice de ella |
 | Quitarlo | De la lista de la consola solo se fue este juego |
 

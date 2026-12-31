@@ -14,7 +14,7 @@ It is not an emulator. It is its authors' own program, built for the console, an
 ## Which console it was tested on
 
 **On an Xbox Series X and on an Xbox Series S**, both in Developer Mode, with keys sent from a PC. **Nobody has played it with a controller yet.**
-What is tested and what is not, and with which package, is in [how it was checked](docs/HOW-IT-WORKS.md#how-it-was-checked).
+What is tested and what is not is in [how it was checked](docs/HOW-IT-WORKS.md#how-it-was-checked).
 
 If you play it, [say here how it went](https://github.com/jajdp/marioparty-xbox/issues).
 

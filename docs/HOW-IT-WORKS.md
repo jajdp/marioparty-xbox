@@ -90,10 +90,10 @@ With no antialiasing there are as many as now: what is left belongs to the drawi
 
 Measured on 2026-12-30 at 1920×1080, with the 2X antialiasing it comes with:
 
-| | Series X, opening | Series X, a party, with v0.2.3 | Series S, opening | Series S, a party |
+| | Series X, opening | Series X, a party | Series S, opening | Series S, a party |
 |---|---|---|---|---|
-| Frames per second, every ten seconds | 33.2 in the first ten, while it gets its shaders ready; after that, 59.5 to 60.1 | 58.3 to 60.0 | 31.7 in the first ten, while it gets its shaders ready; after that, 58.9 to 60.0 | 58.4 to 60.0 |
-| The frame that took the longest | 533 ms when starting; after 20 seconds, 24 ms | 164 ms | 514 ms when starting; after 20 seconds, 27 ms | 159 ms |
+| Frames per second, every ten seconds | 33.2 in the first ten, while it gets its shaders ready; after that, 59.5 to 60.1 | 58.2 to 60.1 | 31.7 in the first ten, while it gets its shaders ready; after that, 58.9 to 60.0 | 58.4 to 60.0 |
+| The frame that took the longest | 533 ms when starting; after 20 seconds, 24 ms | 163 ms | 514 ms when starting; after 20 seconds, 27 ms | 159 ms |
 | Memory, at most, of the 5 GB the console gives | 1.6 GB | 1.7 GB | 1.6 GB | 1.7 GB |
 
 In the parties the four players were the machine, on *DK's Jungle Adventure*, minigames included: more than five minutes in a row on each console.
@@ -129,17 +129,16 @@ Three text files in `LocalState`. Without them, everything is the way it should 
 just under twelve went on the downloads and the patches. The only step not taken was the certificate's: it was signed with one we already had. The
 package that came out is the one that was tested.
 
-**The package**, on an Xbox Series S. On an Xbox Series X, all but the party, the saving and the Xbox button, which were tried there that same day
-with the package of version 1.1.0, which has v0.2.3:
+**The package**, on an Xbox Series S and on an Xbox Series X:
 
 | Test | Detail |
 |---|---|
 | Installing it | On a console without the game: until it is opened once there is no folder for the ROM, and uploading it fails; opened once, it says **Load ROM**; with the ROM in its place and opened again, **Start Game** |
 | With the seed first | It went in, and the package on top of it |
 | On top of another version | The package of version 1.1.0, with v0.2.3, and this one on top: the ROM, the settings and the saved game stayed |
-| A party | The four players set to **COM**, from turn 5 to turn 7, with their minigames. `errores.txt` was left empty |
+| A party | The four players set to **COM**, with their minigames, more than five minutes in a row on each console. `errores.txt` was left empty |
 | Saving | Saved after every turn, the file changed when each one ended. Closed halfway through turn 7 and opened again, it offered turn 7 and went on from its start |
-| Leaving with the Xbox button | Back after ten minutes, it went on where it was. When another game was opened, the console closed it |
+| Leaving with the Xbox button | Back after ten minutes on the Series S, and after one on the Series X, it went on where it was. When another game was opened, the console closed it |
 | The first page and the settings | **Exit** closes the game, **Controls** now has the keyboard's keys too, and **Graphics** what the guide says of it |
 | Removing it | Only this game went from the console's list |
 

@@ -14,7 +14,7 @@ No es un emulador. Es el programa de sus autores, compilado para la consola, y v
 ## En qué consola se probó
 
 **En una Xbox Series X y en una Xbox Series S**, las dos en modo desarrollador, con teclas mandadas desde un PC. **Todavía no lo ha jugado nadie con
-un mando.** Lo que está probado y lo que no, y con qué paquete, en [cómo se verificó](docs/HOW-IT-WORKS.es.md#cómo-se-verificó).
+un mando.** Lo que está probado y lo que no, en [cómo se verificó](docs/HOW-IT-WORKS.es.md#cómo-se-verificó).
 
 Si lo juegas, [di aquí cómo te ha ido](https://github.com/jajdp/marioparty-xbox/issues).
 
